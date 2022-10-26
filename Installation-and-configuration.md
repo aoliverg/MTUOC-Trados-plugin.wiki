@@ -16,3 +16,16 @@ The following interface will appear:
 
 Choose the correct version of Trados Studio and the folder (for all the domain computers, current user or all users) where the plugin will be installed. Clic on the **Next** button. Once the installation is completed click on the **Finnish** button.
 
+## Unsigned complement warning
+
+Depending on the version of the plugin, when opening Trados Studio, a warning indicating that the plugin is unsigned may appear. As the following one:
+
+
+
+<img src="https://github.com/aoliverg/imageswiki/blob/main/sinfirmar-MTUOC-Trados-Plugin-spa.PNG" width=400>
+
+Answer **Yes**.
+
+The plugins are signed by Trados and we ask for the signature once a new version of the plugin is released. As this process takes some days, you may eventually find unsigned plugins.
+
+
