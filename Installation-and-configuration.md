@@ -28,4 +28,15 @@ Answer **Yes**.
 
 The plugins are signed by Trados and we ask for the signature once a new version of the plugin is released. As this process takes some days, you may eventually find unsigned plugins.
 
+## Plugin configuration
+
+To configure the project, once opened a project go to **Project Configuration** and select **Translation memory and machine translation**, either for **All language combination** or for a given languae convination. Then select **Use** and clic on **MTUOC-MACHINE TRANSLATION** and this complement will appear:
+
+<img src="https://github.com/aoliverg/imageswiki/blob/main/use-MTUOC-Trados-Plugin.PNG" width=1000>
+
+Then select it and clic on **Configuration**. The following interface will appear:
+
+
+
+
 
