@@ -34,7 +34,9 @@ To configure the project, once opened a project go to **Project Configuration** 
 
 <img src="https://github.com/aoliverg/imageswiki/blob/main/use-MTUOC-Trados-Plugin.PNG" width=1000>
 
-Then select it and clic on **Configuration**. The following interface will appear:
+Unselect it, in case it's selected, and then clic on **Configuration**. The following interface will appear:
+
+
 
 
 
