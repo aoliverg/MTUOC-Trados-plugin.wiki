@@ -36,9 +36,30 @@ To configure the project, once opened a project go to **Project Configuration** 
 
 Unselect it, in case it's selected, and then clic on **Configuration**. The following interface will appear:
 
+### General tab
+
+<img src="https://github.com/aoliverg/imageswiki/blob/main/general-MTUOC-Trados-Plugin-spa.PNG" width=600>
+
+In this tab we can set the **IP** (or server name) and **Port** of the MTUOC server. No language pair is provided as each IP and port serves an unique language pair. The plugin, nor Trados, make no language verification, so the user should know the language pair of the IP and port combination.
+
+### Connection test tab
+
+<img src="https://github.com/aoliverg/imageswiki/blob/main/prueba%20de%20conexi%C3%B3n-MTUOC-Trados-Plugin-spa.PNG" width=600>
+
+In this tab we can perform a connection test to make sure the server works properly. Write or paste a source sentence and clic on the button **Send**
+
+### Advanced tab
+
+<img src="https://github.com/aoliverg/imageswiki/blob/main/avanzado-MTUOC-Trados-Plugin-spa.PNG" width=600>
+
+In this tab some advanced configuration can be set:
+
+* **Cache - Keep the cache (days)**: to set how many days the cache sould be set. You can also delete the cache at any moment clicking on the **Delete cache** button.
+* **Translation configuration**:
+* **Score**: the score given to the machine translation. This allows to combine machine translation with translation memories. The machine translation target will be selected of the best translation memory match is under this score.
+* **Description**: the description string that will be set in the SDLXLIFF file of the project. The following values can be set: Unknown, TM, Machine translation, Alignment, Context TM, Adaptative Machine Translation, Nmt and AutomaticTranslation.
 
 
+To accept the configuration the button **Accept** can be clicked in any tab.
 
-
-
-
+Once the configuration is done, the source segments will be translated with the MTUOC server set in the configuration.
