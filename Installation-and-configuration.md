@@ -30,7 +30,7 @@ The plug-ins are signed by Trados and we ask for the signature once a new versio
 
 ## Plug-in configuration
 
-To configure the project, once opened a project go to **Project Configuration** and select **Translation memory and machine translation**, either for **All language combination** or for a given languae convination. Then select **Use** and clic on **MTUOC-MACHINE TRANSLATION** and this plug-in will appear:
+To configure the plug-in, once opened a project go to **Project Configuration** and select **Translation memory and machine translation**, either for **All language combination** or for a given languae combination. Then select **Use** and clic on **MTUOC-MACHINE TRANSLATION** and this plug-in will appear:
 
 <img src="https://github.com/aoliverg/imageswiki/blob/main/use-MTUOC-Trados-Plugin.PNG" width=1000>
 
