@@ -26,7 +26,7 @@ Responde **Sí**.
 
 Trados firma los plug-ins bajo petición del desarrollador. Dado que este proceso puede tardar algunos días, puedes encontrarte con algún plug-in sin firmar durante algún tiempo.
 
-## Configuración del plugçin
+## Configuración del plug-in
 
 Para configurar el plug-in, una vez abierto un proyecto ves a **Configuración del proyecto** y selecciona **Memoria de traducción y traducción automática**, ya sea para **Todas las combinaciones de idioams** como para una combinación de lenguas determinada. Después selecciona **Utilizar** y haz clic en **MTUOC-MACHINE TRANSLATION** y aparecerá este plug-in:
 
@@ -40,26 +40,26 @@ Si está seleccionado, deseleccionalo y haz clic en **Configuración**. Aparecer
 
 En esta pestaña podemos configurar la **IP** (o nombre del servidor) y el **Puerto** of the MTUOC server. No language pair is provided as each IP and port serves an unique language pair. The plug-in, nor Trados, make no language verification, so the user should know the language pair of the IP and port combination.
 
-### Connection test tab
+### Pestaña prueba de conexión
 
-<img src="https://github.com/aoliverg/imageswiki/blob/main/prueba%20de%20conexi%C3%B3n-MTUOC-Trados-Plugin-eng.PNG" width=400>
+<img src="https://github.com/aoliverg/imageswiki/blob/main/prueba%20de%20conexi%C3%B3n-MTUOC-Trados-Plugin-spa.PNG" width=400>
 
-In this tab we can perform a connection test to make sure the server works properly. Write or paste a source sentence and clic on the button **Send**
+En esta pestaña podemos llevar a cabo una prueba de traducción para asegurarnos de que el servidor de traducción funciona correctamente. Escribe o engancha una oración en la lengua de partida y haz clic en el botón **Enviar**.
 
-### Advanced tab
+### Pestaña avanzado
 
 <img src="https://github.com/aoliverg/imageswiki/blob/main/avanzado-MTUOC-Trados-Plugin-eng.PNG" width=400>
 
-In this tab some advanced configuration can be set:
+En esta pestaña podemos hacer una serie de configuraciones avanzadas:
 
-* **Cache - Keep the cache (days)**: to set how many days the cache sould be set. You can also delete the cache at any moment clicking on the **Delete cache** button.
-* **Translation configuration**:
-* **Score**: the score given to the machine translation. This allows to combine machine translation with translation memories. The machine translation target will be selected of the best translation memory match is under this score.
-* **Description**: the description string that will be set in the SDLXLIFF file of the project. The following values can be set: Unknown, TM, Machine translation, Alignment, Context TM, Adaptative Machine Translation, Nmt and AutomaticTranslation.
+* **Caché - Conserva la caché (días)**: para establecer el número de días que se tiene que mantener la caché. Puedes borrar la caché en cualquier momento haciendo clic en el botón **Elimina caché**.
+* **Configuración de la traducción**:
+* **Puntuación**: la puntuación dada a la traducción automática. Esto permite combinar traducción automática y memorias de traducción. El segmento traducido automáticamente se seleccionará si la mejor coincidencia de la memoria de traduccion está por debajo de esta puntuación.
+* **Descripción**: la cadena de descripción que se guardará el archivo SDLXLIFF para los segmentos traducidos provinientes de traducción automática. Se puede establecer uno de los siguientes valores: Unknown, TM, Machine translation, Alignment, Context TM, Adaptative Machine Translation, Nmt and AutomaticTranslation.
 
+Para aceptar la configuración, haz clic en el botón **Aceptar**.
 
-To accept the configuration the button **Accept** can be clicked in any tab.
-
+Para cerrar la pantalla de configuración del plugçin y aceptar la configuración del proyecto haz clic en el botón **Aceptar**.
 To close and accept the project settings click on the button **OK**.
 
-Once the configuration is done, the source segments will be translated with the MTUOC server set in the configuration.
+Una vez llevada a cabo la configuración del plug-in, los segmentos en la lengua de partida se traducirán automáticament cono el servidor de traducción MTUO indicado.
