@@ -54,10 +54,10 @@ In this tab we can perform a connection test to make sure the server works prope
 
 In this tab some advanced configuration can be set:
 
-* **Cache - Keep the cache (days)**: to set how many days the cache sould be set. You can also delete the cache at any moment clicking on the **Delete cache** button.
+* **Cache - Keep the cache (days)**: to set how many days the cache sould be kept. You can also delete the cache at any moment clicking on the **Delete cache** button.
 * **Translation configuration**:
 * **Score**: the score given to the machine translation. This allows to combine machine translation with translation memories. The machine translation target will be selected of the best translation memory match is under this score.
-* **Description**: the description string that will be set in the SDLXLIFF file of the project. The following values can be set: Unknown, TM, Machine translation, Alignment, Context TM, Adaptative Machine Translation, Nmt and AutomaticTranslation.
+* **Description**: the description string that will be set in the SDLXLIFF file of the project for the translated segments coming from machine translation. The following values can be set: Unknown, TM, Machine translation, Alignment, Context TM, Adaptative Machine Translation, Nmt and AutomaticTranslation.
 
 
 To accept the configuration the button **Accept** can be clicked in any tab.
