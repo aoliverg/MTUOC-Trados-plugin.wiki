@@ -11,7 +11,7 @@ Uninstall any previous versions of the MTUOC Trados plugin before installing the
 The following interface will appear:
 
 
-<img src="https://github.com/aoliverg/imageswiki/blob/main/installador-MTUOC-Trados-Plugin.PNG" width=400>
+<img src="https://github.com/aoliverg/imageswiki/blob/main/installador-MTUOC-Trados-Plugin-eng.PNG" width=400>
 
 
 Choose the correct version of Trados Studio and the folder (for all the domain computers, current user or all users) where the plugin will be installed. Clic on the **Next** button. Once the installation is completed click on the **Finnish** button.
@@ -22,7 +22,7 @@ Depending on the version of the plugin, when opening Trados Studio, a warning in
 
 
 
-<img src="https://github.com/aoliverg/imageswiki/blob/main/sinfirmar-MTUOC-Trados-Plugin-spa.PNG" width=400>
+<img src="https://github.com/aoliverg/imageswiki/blob/main/sinfirmar-MTUOC-Trados-Plugin-eng.PNG" width=400>
 
 Answer **Yes**.
 
@@ -38,19 +38,19 @@ Unselect it, in case it's selected, and then clic on **Configuration**. The foll
 
 ### General tab
 
-<img src="https://github.com/aoliverg/imageswiki/blob/main/general-MTUOC-Trados-Plugin-spa.PNG" width=400>
+<img src="https://github.com/aoliverg/imageswiki/blob/main/general-MTUOC-Trados-Plugin-eng.PNG" width=400>
 
 In this tab we can set the **IP** (or server name) and **Port** of the MTUOC server. No language pair is provided as each IP and port serves an unique language pair. The plugin, nor Trados, make no language verification, so the user should know the language pair of the IP and port combination.
 
 ### Connection test tab
 
-<img src="https://github.com/aoliverg/imageswiki/blob/main/prueba%20de%20conexi%C3%B3n-MTUOC-Trados-Plugin-spa.PNG" width=400>
+<img src="https://github.com/aoliverg/imageswiki/blob/main/prueba%20de%20conexi%C3%B3n-MTUOC-Trados-Plugin-eng.PNG" width=400>
 
 In this tab we can perform a connection test to make sure the server works properly. Write or paste a source sentence and clic on the button **Send**
 
 ### Advanced tab
 
-<img src="https://github.com/aoliverg/imageswiki/blob/main/avanzado-MTUOC-Trados-Plugin-spa.PNG" width=400>
+<img src="https://github.com/aoliverg/imageswiki/blob/main/avanzado-MTUOC-Trados-Plugin-eng.PNG" width=400>
 
 In this tab some advanced configuration can be set:
 
