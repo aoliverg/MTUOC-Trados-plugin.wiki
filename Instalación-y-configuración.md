@@ -11,7 +11,7 @@ Desinstala cualquier versión anterior de MTUOC Trados plug-in antes de instalar
 Aparecerá la siguiente pantalla:
 
 
-<img src="https://github.com/aoliverg/imageswiki/blob/main/installador-MTUOC-Trados-Plugin-spa.PNG" width=400>
+<img src="https://github.com/aoliverg/imageswiki/blob/main/installador-MTUOC-Trados-Plugin.PNG" width=400>
 
 
 Elige la versión correcta de Trados Studio y la carpeta /Choose the correct version of Trados Studio and the folder (para todos los ordenadores del dominio, para el usuario actual o para todos los usuarios) donde se instalará el plug-in. Haz cli en el botón **Next**. Una vez se ha completado la instalación haz clic en el botón **Finnish**.
