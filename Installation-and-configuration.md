@@ -65,3 +65,32 @@ To accept the configuration the button **Accept** can be clicked in any tab.
 To close and accept the project settings click on the button **OK**.
 
 Once the configuration is done, the source segments will be translated with the MTUOC server set in the configuration.
+
+##Troubleshooting
+
+### Uninstall the plugin
+
+#### Using the Plugin Installer
+
+Your Trados Studio distribution comes with a program that facilitates the installation and uninstallation of plugins. The program is called Sdl.Community.SdlPluginInstaller.exe. Depending on the version this program can be located in different folders on your computer.
+
+For example, in Trados Studio 2022 the program most probably is located at: ProgramFiles (x86)> Trados > Plugin installer. Once located, double-click on it and the following (or similar) interface would appear:
+
+<img src="https://github.com/aoliverg/imageswiki/blob/main/PluginInstaller2022.PNG" width=400>
+
+In this interface, be sure the correct version of Trados is selected in **Filter by Studio version:". The plugin will appear and you can uninstall it clicking on the **Uninstall** button at the right of the plugin.
+
+For other versions of Trados Studio, for example the 2021, the program can be located at: ProgramFiles (x86)> SDL > Plugin installer.
+
+#### Manually uninstalling the plugin
+
+You can also manually uninstall the plugin deleting some files and folders in your computer. The location of these files and foldes may depend on the version and the installation. 
+
+For Trados Studio 2022, try locating the following folder. Under the User's folder, locate the AppData folder and go to \AppData\Roaming\Trados\Trados Studio\17\Plugins. Under this folder, you'll find two subfolders: Packages and Unpacked. In the Unpacked folder, delete the SDL.Trados.MTUOC folder. If this plugin is the only one installed in the system, you can safely delete all the Unpacked folder. Then, go to the Packages folder and delete all the files corresponding to this plugin.
+
+For Trados Studio 2021, follow the same procedure in the folder \AppData\Roaming\SDL\SDL Trados Studio\16\Plugins.
+
+For Trados Studio 2019, follow the same procedure in the folder \AppData\Roaming\SDL\SDL Trados Studio\15\Plugins.
+
+
+
