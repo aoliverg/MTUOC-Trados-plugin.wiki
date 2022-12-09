@@ -66,7 +66,7 @@ To close and accept the project settings click on the button **OK**.
 
 Once the configuration is done, the source segments will be translated with the MTUOC server set in the configuration.
 
-##Troubleshooting
+## Troubleshooting
 
 ### Uninstall the plugin
 
@@ -92,5 +92,15 @@ For Trados Studio 2021, follow the same procedure in the folder \AppData\Roaming
 
 For Trados Studio 2019, follow the same procedure in the folder \AppData\Roaming\SDL\SDL Trados Studio\15\Plugins.
 
+### Manual installation of the plugin
+
+The plugin can manually installed following these steps:
+
+* Download the zip file corresponding to your version of Trados Studio.
+* Uncompress the zip file.
+* Copy all the files and folders to the following folders, depending on the version of Trados Studio:
+** For Trados Studio 2019, on your user's folder in \AppData\Roaming\SDL\SDL Trados Studio\15\Plugins\Packages
+** For Trados Studio 2021, on your user's folder in \AppData\Roaming\SDL\SDL Trados Studio\16\Plugins\Packages
+** For Trados Studio 2022, on your user's folder in \AppData\Roaming\Trados\Trados Studio\17\Plugins\Packages
 
 
