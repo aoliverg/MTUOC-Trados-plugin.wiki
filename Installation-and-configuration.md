@@ -96,11 +96,12 @@ For Trados Studio 2019, follow the same procedure in the folder \AppData\Roaming
 
 The plugin can manually installed following these steps:
 
-* Download the zip file corresponding to your version of Trados Studio.
-* Uncompress the zip file.
-* Copy all the files and folders to the following folders, depending on the version of Trados Studio:
-** For Trados Studio 2019, on your user's folder in \AppData\Roaming\SDL\SDL Trados Studio\15\Plugins\Packages
-** For Trados Studio 2021, on your user's folder in \AppData\Roaming\SDL\SDL Trados Studio\16\Plugins\Packages
-** For Trados Studio 2022, on your user's folder in \AppData\Roaming\Trados\Trados Studio\17\Plugins\Packages
+1. Download the zip file corresponding to your version of Trados Studio.
+
+2. Uncompress the zip file.
+3. Copy all the files and folders to the following folders, depending on the version of Trados Studio:
+* For Trados Studio 2019, on your user's folder in \AppData\Roaming\SDL\SDL Trados Studio\15\Plugins\Packages
+* For Trados Studio 2021, on your user's folder in \AppData\Roaming\SDL\SDL Trados Studio\16\Plugins\Packages
+* For Trados Studio 2022, on your user's folder in \AppData\Roaming\Trados\Trados Studio\17\Plugins\Packages
 
 
